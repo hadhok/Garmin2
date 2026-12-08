@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-07T22:33:19",
+  "updated_at": "2026-12-08T21:11:19",
   "coach": "Claude",
   "stats_snapshot": {
-    "phase": "progression",
+    "phase": "maintien",
     "fatigue_level": "balanced",
     "garmin_status": null,
-    "ctl": 59.5,
-    "atl": 51.0,
-    "tsb": 8.5,
-    "effort_idx": 0.86,
-    "body_battery": 58,
+    "ctl": 61.1,
+    "atl": 61.6,
+    "tsb": -0.5,
+    "effort_idx": 0.87,
+    "body_battery": 14,
     "training_readiness": null,
-    "niveau": "Sportif",
-    "total_activites": 332,
+    "niveau": "Athlète",
+    "total_activites": 333,
     "total_km": 724
   },
   "items": [
     {
       "type": "tip",
-      "icon": "💪",
-      "title": "Productif",
-      "text": "Effort pondéré 7j : 0.9× (1.0 = charge de base, >2 = intense). TSB +8 pts (CTL 59.5 / ATL 51.0). • HRV 44.5 ms (+3 ms vs S-1) • Sommeil 8.3h/nuit • Body Battery : 58%"
+      "icon": "🟢",
+      "title": "En maintien",
+      "text": "Effort pondéré 7j : 0.9× (1.0 = charge de base, >2 = intense). TSB -0 pts (CTL 61.1 / ATL 61.6). • HRV 43.5 ms (+2 ms vs S-1) • Sommeil 8.1h/nuit • Body Battery : 14%"
     },
     {
       "type": "tip",
       "icon": "🔍",
       "title": "Points de vigilance",
-      "text": "📊 manque de Zone 1-2 (44% vs ≥75% recommandé) — cardio de base sous-développé\n📊 Zone 3 trop présente (36%) — zone piège : trop dure pour récupérer, trop facile pour progresser\n📉 Semaine très creuse (207 pts vs 547 moy.)"
+      "text": "📊 manque de Zone 1-2 (42% vs ≥75% recommandé) — cardio de base sous-développé\n📊 Zone 3 trop présente (37%) — zone piège : trop dure pour récupérer, trop facile pour progresser"
     },
     {
       "type": "goal",
       "icon": "📋",
-      "title": "Prescription : Séance longue — Endurance fondamentale",
-      "text": "[Body Battery 58% · TSB +8] Bonne forme, mise sur le volume. 60-90 min à allure modérée. — Z2 — 65-75% FCmax"
+      "title": "Prescription : Récupération active",
+      "text": "Hier : Speed (other). [Body Battery 14% · TSB -0] Réserves très basses. 20-30 min marche, mobilité ou yoga uniquement. — Z1 — FC < 120 bpm"
     }
   ]
 }
