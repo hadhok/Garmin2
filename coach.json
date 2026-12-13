@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-12T02:12:45",
+  "updated_at": "2026-12-13T00:56:37",
   "coach": "Claude",
   "stats_snapshot": {
     "phase": "maintien",
     "fatigue_level": "tired",
     "garmin_status": null,
-    "ctl": 65.2,
-    "atl": 80.1,
-    "tsb": -14.9,
+    "ctl": 63.7,
+    "atl": 68.7,
+    "tsb": -5.0,
     "effort_idx": 1.0,
-    "body_battery": 27.0,
+    "body_battery": 20.3,
     "training_readiness": null,
     "niveau": "Athlète",
     "total_activites": 335,
@@ -20,7 +20,7 @@
       "type": "warning",
       "icon": "🟡",
       "title": "Sous tension",
-      "text": "Effort pondéré 7j : 1.0× (1.0 = charge de base, >2 = intense). TSB -15 pts (CTL 65.2 / ATL 80.1). • HRV 41.7 ms (-1 ms vs S-1) • Sommeil 8.1h/nuit • Body Battery : 27%"
+      "text": "Effort pondéré 7j : 1.0× (1.0 = charge de base, >2 = intense). TSB -5 pts (CTL 63.7 / ATL 68.7). • HRV 41.3 ms (-1 ms vs S-1) • Sommeil 8.0h/nuit • Body Battery : 20%"
     },
     {
       "type": "tip",
@@ -32,7 +32,7 @@
       "type": "goal",
       "icon": "📋",
       "title": "Prescription : Récupération active",
-      "text": "Hier : Speed (hockey). [Body Battery 27% · TSB -15] Réserves très basses. 20-30 min marche, mobilité ou yoga uniquement. — Z1 — FC < 120 bpm"
+      "text": "[Body Battery 20% · TSB -5] Réserves très basses. 20-30 min marche, mobilité ou yoga uniquement. — Z1 — FC < 120 bpm"
     }
   ]
 }
