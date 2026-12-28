@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T15:54:16",
+  "updated_at": "2026-12-28T19:49:26",
   "coach": "Claude",
   "stats_snapshot": {
     "phase": "vigilance",
     "fatigue_level": "tired",
     "garmin_status": null,
-    "ctl": 50.3,
-    "atl": 16.5,
-    "tsb": 33.7,
-    "effort_idx": 1.0,
-    "body_battery": 37,
+    "ctl": 49.0,
+    "atl": 14.2,
+    "tsb": 34.9,
+    "effort_idx": 0.0,
+    "body_battery": 31,
     "training_readiness": null,
     "niveau": "Sportif",
     "total_activites": 337,
@@ -20,19 +20,19 @@
       "type": "warning",
       "icon": "🟡",
       "title": "Sous tension",
-      "text": "Effort pondéré 7j : 1.0× (1.0 = charge de base, >2 = intense). TSB +34 pts (CTL 50.3 / ATL 16.5). • HRV 35.0 ms (-7 ms vs S-1) • Sommeil 7.3h/nuit • Body Battery : 37%"
+      "text": "Effort pondéré 7j : 0.0× (1.0 = charge de base, >2 = intense). TSB +35 pts (CTL 49.0 / ATL 14.2). • HRV 36.2 ms (-4 ms vs S-1) • Sommeil 7.4h/nuit • Body Battery : 31%"
     },
     {
       "type": "tip",
       "icon": "🔍",
       "title": "Points de vigilance",
-      "text": "💤 Sommeil limite (7.3h) — vise 7h30 minimum\n💛 HRV statut UNBALANCED — système nerveux sous pression\n📊 manque de Zone 1-2 (13% vs ≥75% recommandé) — cardio de base sous-développé\n📊 Zone 3 trop présente (25%) — zone piège : trop dure pour récupérer, trop facile pour progresser\n📊 Zone 4-5 élevée (63%) — surveille la fatigue accumulée\n📉 Semaine très creuse (0 pts vs 281 moy.)\n🔋 Body Battery max à 48% — tu ne récupères pas complètement la nuit"
+      "text": "💤 Sommeil limite (7.4h) — vise 7h30 minimum\n💛 HRV statut UNBALANCED — système nerveux sous pression\n📊 manque de Zone 1-2 (13% vs ≥75% recommandé) — cardio de base sous-développé\n📊 Zone 3 trop présente (25%) — zone piège : trop dure pour récupérer, trop facile pour progresser\n📊 Zone 4-5 élevée (63%) — surveille la fatigue accumulée\n📉 Semaine très creuse (0 pts vs 258 moy.)"
     },
     {
       "type": "goal",
       "icon": "📋",
       "title": "Prescription : Séance légère — Zone 2",
-      "text": "[Body Battery 37% · TSB +34] Fatigue accumulée malgré une BB correcte. 45-60 min à allure conversationnelle. — Z2 — 60-70% FCmax"
+      "text": "[Body Battery 31% · TSB +35] Fatigue accumulée malgré une BB correcte. 45-60 min à allure conversationnelle. — Z2 — 60-70% FCmax"
     }
   ]
 }
