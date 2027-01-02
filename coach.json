@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01T17:08:39",
+  "updated_at": "2027-01-02T15:59:35",
   "coach": "Claude",
   "stats_snapshot": {
     "phase": "pic_de_forme",
     "fatigue_level": "balanced",
     "garmin_status": null,
-    "ctl": 44.6,
-    "atl": 8.4,
-    "tsb": 36.3,
+    "ctl": 43.5,
+    "atl": 7.2,
+    "tsb": 36.4,
     "effort_idx": 0.4,
-    "body_battery": 42,
+    "body_battery": 87,
     "training_readiness": null,
     "niveau": "Sportif",
     "total_activites": 338,
@@ -20,19 +20,19 @@
       "type": "tip",
       "icon": "🚀",
       "title": "Pic de forme",
-      "text": "Effort pondéré 7j : 0.4× (1.0 = charge de base, >2 = intense). TSB +36 pts (CTL 44.6 / ATL 8.4). • HRV 41.3 ms (+10 ms vs S-1) • Sommeil 6.7h/nuit • Body Battery : 42%"
+      "text": "Effort pondéré 7j : 0.4× (1.0 = charge de base, >2 = intense). TSB +36 pts (CTL 43.5 / ATL 7.2). • HRV 43.2 ms (+11 ms vs S-1) • Sommeil 7.1h/nuit • Body Battery : 87%"
     },
     {
       "type": "tip",
       "icon": "🔍",
       "title": "Points de vigilance",
-      "text": "💤 Sommeil limite (6.7h) — vise 7h30 minimum\n✅ Structure d'entraînement polarisée (idéale) sur 2 séances analysées\n📉 Semaine très creuse (8 pts vs 243 moy.)"
+      "text": "💤 Sommeil limite (7.1h) — vise 7h30 minimum\n✅ Structure d'entraînement polarisée (idéale) sur 2 séances analysées\n📉 Semaine très creuse (8 pts vs 243 moy.)"
     },
     {
       "type": "goal",
       "icon": "📋",
-      "title": "Prescription : Séance modérée — Tempo",
-      "text": "[Body Battery 42% · TSB +36] Forme correcte. 50 min : 10 min Z2 + 25 min tempo + 15 min retour au calme. — Z3 → Z4"
+      "title": "Prescription : Séance longue — Endurance fondamentale",
+      "text": "[Body Battery 87% · TSB +36] Bonne forme, mise sur le volume. 60-90 min à allure modérée. — Z2 — 65-75% FCmax"
     }
   ]
 }
